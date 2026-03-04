@@ -1,4 +1,4 @@
-// Questions du Quiz "Tu connais Beni ?" - Edition mets camerounais & Infirmiere Supreme
+// Questions du Quiz "Tu connais Beni ?" - Edition Infirmiere Supreme
 
 export const quizQuestions = [
   {
@@ -10,23 +10,30 @@ export const quizQuestions = [
   },
   {
     id: 2,
-    question: 'Quel jeu Beni prefere entre ces deux-la ?',
-    options: ['Sudoku', 'Echecs', 'Ludo', 'Scrabble'],
+    question: 'Que repond Nadege quand Beni lui demande ou elle va ?',
+    options: ['"Au travail"', '"Chez mon gars"', '"Ca te regarde pas"', '"A la pharmacie"'],
     correctIndex: 1,
-    funFact: 'Les echecs c\'est ma passion ! Mais toi et ton sudoku la... chacun son delire !',
+    funFact: '"Chez mon gars" ! Ce gars mysterieux que personne n\'a jamais vu... il est imaginaire Nadege, avoue !',
   },
   {
     id: 3,
-    question: 'Comment Beni appelle Nadege pour la taquiner ?',
-    options: ['Docteur Nadege', 'Infirmiere Supreme', 'Madame la nurse', 'Chef des hopitaux'],
+    question: 'Avec qui Nadege veut marier Beni de force ?',
+    options: ['Marie Claire', 'Marie Pascale', 'Marie Louise', 'Marie Jeanne'],
     correctIndex: 1,
-    funFact: 'L\'Infirmiere Supreme ! Diplome en poche et humour en bonus !',
+    funFact: 'Marie Pascale ! Nadege a deja planifie le mariage dans sa tete. Moi je n\'ai meme pas dit oui !',
   },
   {
     id: 4,
-    question: 'Quel est le petit-dejeuner prefere de Beni ?',
-    options: ['Beignets haricots', 'Pain charger', 'Bouillie de mais', 'Omelette spaghetti'],
-    correctIndex: 0,
-    funFact: 'Les beignets haricots du coin, on y allait ensemble chaque samedi matin !',
+    question: 'Comment Beni appelle Nadege pour la taquiner ?',
+    options: ['Docteur Nadege', 'Infirmiere Supreme', 'Madame la nurse', 'Chef des hopitaux'],
+    correctIndex: 1,
+    funFact: 'L\'Infirmiere Supreme ! Diplome en poche, et elle s\'en sert surtout pour me malmener.',
+  },
+  {
+    id: 5,
+    question: 'Qu\'est-ce qui enerve Nadege chez Beni ?',
+    options: ['Qu\'il mange trop', 'Qu\'il drague des filles', 'Qu\'il ronfle', 'Qu\'il est en retard'],
+    correctIndex: 1,
+    funFact: 'Elle supporte PAS me voir avec une fille ! "Et Marie Pascale alors ?!" comme si c\'etait decide...',
   },
 ];

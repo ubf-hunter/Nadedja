@@ -22,7 +22,7 @@ export const slidesConfig = [
     type: 'photo',
     props: {
       src: '/media/photos/photo-01.jpg',
-      caption: 'L\'Infirmiere Supreme en mode selfie',
+      caption: 'L\'Infirmiere Supreme en mode selfie... elle va "chez son gars" apres',
       alt: 'Nadege - selfie peace sign',
     },
   },
@@ -34,10 +34,10 @@ export const slidesConfig = [
       title: 'Nos conversations Beni & Nadege',
       data: [
         { name: 'Fou rire', value: 65, color: '#fbbf24' },
-        { name: 'Potins', value: 15, color: '#ff6b9d' },
-        { name: 'Se plaindre', value: 10, color: '#c084fc' },
-        { name: 'Trucs serieux', value: 5, color: '#34d399' },
-        { name: 'Diagnostic medical', value: 5, color: '#60a5fa' },
+        { name: '"Je vais chez mon gars"', value: 12, color: '#ff6b9d' },
+        { name: 'Se plaindre', value: 8, color: '#c084fc' },
+        { name: 'Diagnostic medical', value: 8, color: '#60a5fa' },
+        { name: '"Marie pas Marie Pascale"', value: 7, color: '#34d399' },
       ],
     },
   },
@@ -50,7 +50,7 @@ export const slidesConfig = [
     id: 'transition-1',
     type: 'transition',
     props: {
-      text: 'Mais on ne fait pas que rigoler, Nadege... enfin, si, a 65%',
+      text: 'Mais on ne fait pas que rigoler, Nadege... enfin, si, a 65%. Les 35% restants c\'est toi qui me malmenes.',
       icon: 'messageHeart',
     },
   },
@@ -92,7 +92,7 @@ export const slidesConfig = [
     type: 'photo',
     props: {
       src: '/media/photos/photo-03.jpg',
-      caption: 'Le regard de l\'Infirmiere Supreme quand je refuse de manger mes legumes',
+      caption: 'Le regard quand elle me voit draguer une fille... "Et Marie Pascale alors ?!"',
       alt: 'Nadege - regard serieux',
     },
   },
@@ -122,8 +122,8 @@ export const slidesConfig = [
     type: 'photo',
     props: {
       src: '/media/photos/photo-05.jpg',
-      caption: 'L\'Infirmiere Supreme et son patient prefere',
-      alt: 'Nadege et Beni - moment complice',
+      caption: 'L\'Infirmiere Supreme et son patient prefere... celui qu\'elle malmene le plus',
+      alt: 'Nadege et Beni ensemble',
     },
   },
   {
@@ -131,7 +131,7 @@ export const slidesConfig = [
     type: 'final',
     props: {
       message:
-        'Ma chere Nadege, l\'Infirmiere Supreme de mon coeur. Merci pour chaque fou rire, chaque plat d\'eru qui me rend fou, chaque partie de sudoku ou tu me bats (oui oui), et chaque moment ou tu as ete la pour moi. Tu es bien plus qu\'une soeur, tu es ma meilleure amie. Ton frere Beni t\'aime fort.',
+        'Ma chere Nadege, l\'Infirmiere Supreme de mon coeur. Merci pour chaque fou rire, chaque plat d\'eru qui me rend fou, chaque "je vais chez mon gars" qui me fait mourir de rire, et chaque fois ou tu me malmenes comme ton patient numero 1. Meme si tu veux me marier de force avec Marie Pascale et que tu detestes me voir draguer... tu restes ma meilleure amie. Ton frere Beni t\'aime fort. (Et ton gars est toujours imaginaire.)',
     },
   },
 ];

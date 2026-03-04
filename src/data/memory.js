@@ -3,11 +3,11 @@
 
 export const memoryPairs = [
   { id: 1, emoji: '🩺', label: 'Infirmiere Supreme' },
-  { id: 2, emoji: '♟️', label: 'Echecs de Beni' },
-  { id: 3, emoji: '🔢', label: 'Sudoku de Nadege' },
+  { id: 2, emoji: '👻', label: 'Le gars imaginaire' },
+  { id: 3, emoji: '💍', label: 'Marie Pascale' },
   { id: 4, emoji: '🍲', label: 'Eru de Nadege' },
   { id: 5, emoji: '😂', label: 'Fous rires 65%' },
-  { id: 6, emoji: '💜', label: 'Frere et soeur' },
+  { id: 6, emoji: '🙄', label: 'Beni qui drague' },
 ];
 
 // Fonction pour generer le deck de cartes melangees

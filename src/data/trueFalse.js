@@ -3,32 +3,38 @@
 export const anecdotes = [
   {
     id: 1,
-    statement: 'Nadege me bat toujours au sudoku',
+    statement: 'Nadege a un "gars" que personne n\'a jamais vu',
     isTrue: true,
-    detail: 'L\'Infirmiere Supreme est aussi une Sudoku Supreme. Je reste imbattable aux echecs par contre !',
+    detail: '"Je vais chez mon gars" qu\'elle dit ! Ce gars est aussi reel que ma patience quand elle me malmene : IMAGINAIRE.',
   },
   {
     id: 2,
-    statement: 'Je prefere l\'eru de Nadege a celui de n\'importe qui d\'autre',
+    statement: 'Nadege veut que Beni se marie avec Marie Pascale',
     isTrue: true,
-    detail: 'En verite, j\'aime tout ce qu\'elle prepare. Mais chuuut, faut pas lui dire pour les chevilles...',
+    detail: 'Elle a deja prevu la date, la robe, et le menu. Moi j\'ai juste prevu de fuir.',
   },
   {
     id: 3,
-    statement: 'Nadege m\'a deja diagnostique une maladie imaginaire pour me faire peur',
-    isTrue: true,
-    detail: 'L\'Infirmiere Supreme qui utilise ses pouvoirs pour le mal ! Tu m\'as fait croire que j\'avais une maladie rare !',
+    statement: 'Nadege est contente quand Beni drague une fille',
+    isTrue: false,
+    detail: 'FAUX ! Elle me fait les yeux noirs et me rappelle l\'existence de Marie Pascale. Comme si j\'avais signe un contrat !',
   },
   {
     id: 4,
-    statement: 'Tu es la premiere personne que j\'appelle quand ca ne va pas',
+    statement: 'Nadege malmene Beni comme patient',
     isTrue: true,
-    detail: 'Parce que l\'Infirmiere Supreme soigne autant le coeur que le corps.',
+    detail: 'L\'Infirmiere Supreme utilise ses pouvoirs sur moi ! Piqures, diagnostics terrifiants, et zero compassion.',
   },
   {
     id: 5,
+    statement: 'Beni prefere l\'eru de Nadege a celui de n\'importe qui',
+    isTrue: true,
+    detail: 'En verite, j\'aime TOUT ce qu\'elle prepare. Mais l\'eru c\'est le chef-d\'oeuvre. Faut pas lui dire, ses chevilles...',
+  },
+  {
+    id: 6,
     statement: 'Beni a deja essaye de tricher au sudoku pour battre Nadege',
     isTrue: true,
-    detail: 'Et j\'ai quand meme perdu. Certaines batailles ne sont pas faites pour etre gagnees...',
+    detail: 'Et j\'ai quand meme perdu. Moi je reste aux echecs, au moins la je gagne !',
   },
 ];
