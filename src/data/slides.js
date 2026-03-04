@@ -121,7 +121,7 @@ export const slidesConfig = [
     id: 'photo-5',
     type: 'photo',
     props: {
-      src: '/media/photos/photo-05.jpg',
+      src: '/media/photos/Nadege&moi.jpg',
       caption: 'L\'Infirmiere Supreme et son patient prefere... celui qu\'elle malmene le plus',
       alt: 'Nadege et Beni ensemble',
     },

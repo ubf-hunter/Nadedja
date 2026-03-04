@@ -14,7 +14,7 @@ const initialState = {
 
   // Scores des mini-jeux
   games: {
-    quiz: { score: 0, total: 5, completed: false },
+    quiz: { score: 0, total: 6, completed: false },
     memory: { moves: 0, completed: false },
     trueFalse: { score: 0, total: 6, completed: false },
   },

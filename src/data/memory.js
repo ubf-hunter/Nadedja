@@ -8,6 +8,8 @@ export const memoryPairs = [
   { id: 4, emoji: '🍲', label: 'Eru de Nadege' },
   { id: 5, emoji: '😂', label: 'Fous rires 65%' },
   { id: 6, emoji: '🙄', label: 'Beni qui drague' },
+  { id: 7, emoji: '🍪', label: 'Biscuit Duo' },
+  { id: 8, emoji: '♟️', label: 'Echecs de Beni' },
 ];
 
 // Fonction pour generer le deck de cartes melangees

@@ -33,8 +33,8 @@ export const anecdotes = [
   },
   {
     id: 6,
-    statement: 'Beni a deja essaye de tricher au sudoku pour battre Nadege',
+    statement: 'Le biscuit prefere de Nadege s\'appelle "Duo"',
     isTrue: true,
-    detail: 'Et j\'ai quand meme perdu. Moi je reste aux echecs, au moins la je gagne !',
+    detail: 'Elle peut finir un paquet entier en une seance ! L\'Infirmiere Supreme a un point faible sucre : les Duo. Et elle ne partage PAS.',
   },
 ];

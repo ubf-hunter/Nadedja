@@ -36,4 +36,11 @@ export const quizQuestions = [
     correctIndex: 1,
     funFact: 'Elle supporte PAS me voir avec une fille ! "Et Marie Pascale alors ?!" comme si c\'etait decide...',
   },
+  {
+    id: 6,
+    question: 'Quel est le biscuit prefere de Nadege ?',
+    options: ['Oreo', 'Duo', 'Prince', 'Digestive'],
+    correctIndex: 1,
+    funFact: 'Le Duo ! Elle peut finir un paquet entier sans partager une miette. Meme avec son patient prefere.',
+  },
 ];
